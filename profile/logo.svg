@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#1b4332"/>
+  <g transform="translate(-20 -13)">
+  <!-- the D: its bowl is a page, its stem ends in a pen nib -->
+  <path d="M146 96h104c100 0 156 64 156 150s-56 150-156 150h-52l-26 46-26-46z" fill="#f1faee"/>
+  <!-- the inside of the D (the page) -->
+  <path d="M198 148h50c64 0 104 40 104 98s-40 98-104 98h-50z" fill="#1b4332"/>
+  <!-- text lines on the page -->
+  <rect x="224" y="204" width="82" height="16" rx="8" fill="#95d5b2"/>
+  <rect x="224" y="238" width="100" height="16" rx="8" fill="#95d5b2"/>
+  <rect x="224" y="272" width="62" height="16" rx="8" fill="#f4a261"/>
+  <!-- the nib's slit and hole -->
+  <path d="M172 396v28" stroke="#1b4332" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="172" cy="392" r="7" fill="#1b4332"/>
+  </g>
+</svg>
